@@ -1,0 +1,182 @@
+[
+  {
+    "id": "event_001",
+    "title": "Q4 Planning Kickoff",
+    "start": "2025-10-01T09:00:00",
+    "end": "2025-10-01T10:30:00",
+    "attendees": ["Sarah Chen", "Marcus Rodriguez", "Emily Thompson"],
+    "location": "Conference Room A",
+    "description": "Initial planning session for Q4 budget allocation and strategic priorities"
+  },
+  {
+    "id": "event_002",
+    "title": "AI Strategy Workshop - Phase 1",
+    "start": "2025-10-03T14:00:00",
+    "end": "2025-10-03T16:00:00",
+    "attendees": ["Dr. James Lee", "Sarah Chen", "Tech Team"],
+    "location": "Innovation Lab",
+    "description": "Brainstorming session for AI pilot projects and use case identification"
+  },
+  {
+    "id": "event_003",
+    "title": "Budget Review - Engineering",
+    "start": "2025-10-05T10:00:00",
+    "end": "2025-10-05T11:30:00",
+    "attendees": ["Marcus Rodriguez", "Sarah Chen"],
+    "location": "Virtual - Zoom",
+    "description": "Review engineering department Q4 budget requests and forecast adjustments"
+  },
+  {
+    "id": "event_004",
+    "title": "Product Launch Prep - Marketing Sync",
+    "start": "2025-10-08T13:00:00",
+    "end": "2025-10-08T14:30:00",
+    "attendees": ["Emily Thompson", "Marketing Team", "Sarah Chen"],
+    "location": "Marketing Office",
+    "description": "Align on product launch timeline, messaging, and channel strategy"
+  },
+  {
+    "id": "event_005",
+    "title": "AI Ethics & Governance Meeting",
+    "start": "2025-10-10T15:00:00",
+    "end": "2025-10-10T16:30:00",
+    "attendees": ["Dr. James Lee", "Legal Team", "Sarah Chen"],
+    "location": "Conference Room B",
+    "description": "Discuss AI governance framework, compliance requirements, and ethical guidelines"
+  },
+  {
+    "id": "event_006",
+    "title": "Q4 Budget - Department Heads Meeting",
+    "start": "2025-10-12T09:00:00",
+    "end": "2025-10-12T11:00:00",
+    "attendees": ["All Department Heads", "CFO", "Sarah Chen"],
+    "location": "Board Room",
+    "description": "Comprehensive budget review with all departments, identify optimization opportunities"
+  },
+  {
+    "id": "event_007",
+    "title": "Product Launch - Beta Testing Review",
+    "start": "2025-10-15T10:00:00",
+    "end": "2025-10-15T11:30:00",
+    "attendees": ["Emily Thompson", "QA Team", "Product Team"],
+    "location": "Product Lab",
+    "description": "Review beta testing results, identify critical bugs and user feedback"
+  },
+  {
+    "id": "event_008",
+    "title": "AI Pilot Projects - Progress Check",
+    "start": "2025-10-17T14:00:00",
+    "end": "2025-10-17T15:30:00",
+    "attendees": ["Dr. James Lee", "Data Science Team", "Sarah Chen"],
+    "location": "Innovation Lab",
+    "description": "Review progress on customer service AI bot and document classification pilots"
+  },
+  {
+    "id": "event_009",
+    "title": "Budget Variance Analysis",
+    "start": "2025-10-19T11:00:00",
+    "end": "2025-10-19T12:00:00",
+    "attendees": ["Marcus Rodriguez", "Finance Team"],
+    "location": "Finance Office",
+    "description": "Analyze Q3 budget variances and adjust Q4 projections accordingly"
+  },
+  {
+    "id": "event_010",
+    "title": "Product Launch - Final Go/No-Go",
+    "start": "2025-10-22T09:00:00",
+    "end": "2025-10-22T10:30:00",
+    "attendees": ["Emily Thompson", "Executive Team", "Sarah Chen"],
+    "location": "Executive Conference Room",
+    "description": "Final decision meeting for November 15 product launch - review all readiness criteria"
+  },
+  {
+    "id": "event_011",
+    "title": "AI Training Session - Team Enablement",
+    "start": "2025-10-24T13:00:00",
+    "end": "2025-10-24T16:00:00",
+    "attendees": ["All Staff", "Dr. James Lee", "External Trainer"],
+    "location": "Main Auditorium",
+    "description": "Company-wide training on AI tools, best practices, and responsible usage"
+  },
+  {
+    "id": "event_012",
+    "title": "Q4 Budget - Final Adjustments",
+    "start": "2025-10-26T10:00:00",
+    "end": "2025-10-26T12:00:00",
+    "attendees": ["Marcus Rodriguez", "Sarah Chen", "CFO"],
+    "location": "CFO Office",
+    "description": "Final budget reconciliation before board presentation"
+  },
+  {
+    "id": "event_013",
+    "title": "Product Launch - Marketing Campaign Review",
+    "start": "2025-10-29T14:00:00",
+    "end": "2025-10-29T15:30:00",
+    "attendees": ["Emily Thompson", "Creative Team", "Sarah Chen"],
+    "location": "Marketing Studio",
+    "description": "Review and approve final marketing materials for launch campaign"
+  },
+  {
+    "id": "event_014",
+    "title": "AI Strategy - Steering Committee",
+    "start": "2025-10-31T09:00:00",
+    "end": "2025-10-31T11:00:00",
+    "attendees": ["Executive Team", "Dr. James Lee", "Sarah Chen"],
+    "location": "Board Room",
+    "description": "Present AI roadmap, pilot results, and secure funding for Phase 2"
+  },
+  {
+    "id": "event_015",
+    "title": "Q4 Budget - Board Presentation",
+    "start": "2025-11-02T14:00:00",
+    "end": "2025-11-02T16:00:00",
+    "attendees": ["Board of Directors", "Marcus Rodriguez", "Sarah Chen"],
+    "location": "Board Room",
+    "description": "Present final Q4 budget to board for approval"
+  },
+  {
+    "id": "event_016",
+    "title": "Product Launch - T-7 Days Readiness Check",
+    "start": "2025-11-08T10:00:00",
+    "end": "2025-11-08T11:30:00",
+    "attendees": ["Launch Team", "Emily Thompson", "Sarah Chen"],
+    "location": "War Room",
+    "description": "Final week countdown - verify all systems, support, and logistics ready"
+  },
+  {
+    "id": "event_017",
+    "title": "AI Model Performance Review",
+    "start": "2025-11-10T15:00:00",
+    "end": "2025-11-10T16:30:00",
+    "attendees": ["Dr. James Lee", "ML Engineers", "Product Team"],
+    "location": "Innovation Lab",
+    "description": "Review AI model accuracy metrics and discuss optimization strategies"
+  },
+  {
+    "id": "event_018",
+    "title": "Product Launch Day - Command Center",
+    "start": "2025-11-15T08:00:00",
+    "end": "2025-11-15T18:00:00",
+    "attendees": ["All Launch Team Members", "Emily Thompson", "Sarah Chen"],
+    "location": "Launch Command Center",
+    "description": "Live monitoring of product launch across all channels"
+  },
+  {
+    "id": "event_019",
+    "title": "Post-Launch Debrief",
+    "start": "2025-11-18T13:00:00",
+    "end": "2025-11-18T14:30:00",
+    "attendees": ["Launch Team", "Emily Thompson", "Sarah Chen"],
+    "location": "Conference Room A",
+    "description": "Review launch metrics, customer feedback, and identify lessons learned"
+  },
+  {
+    "id": "event_020",
+    "title": "AI Strategy - Phase 2 Planning",
+    "start": "2025-11-20T10:00:00",
+    "end": "2025-11-20T12:00:00",
+    "attendees": ["Dr. James Lee", "Engineering Leads", "Sarah Chen"],
+    "location": "Innovation Lab",
+    "description": "Plan Phase 2 AI initiatives based on pilot learnings and available budget"
+  }
+]

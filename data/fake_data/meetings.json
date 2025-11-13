@@ -1,0 +1,142 @@
+[
+  {
+    "id": "note_001",
+    "meeting_title": "Q4 Planning Kickoff",
+    "date": "2025-10-01T09:00:00",
+    "attendees": ["Sarah Chen", "Marcus Rodriguez", "Emily Thompson", "Dr. James Lee", "Department Heads"],
+    "summary": "Kicked off Q4 planning with focus on three strategic initiatives: budget finalization, AI strategy advancement, and November 15 product launch. Each department presented current spending status and identified optimization opportunities. Target: find $200K in organizational savings while maintaining service levels. Next steps: Department heads to submit detailed budget proposals by Oct 5."
+  },
+  {
+    "id": "note_002",
+    "meeting_title": "AI Strategy Workshop - Phase 1",
+    "date": "2025-10-03T14:00:00",
+    "attendees": ["Dr. James Lee", "Sarah Chen", "Data Science Team", "Product Team"],
+    "summary": "Comprehensive brainstorming session for AI pilot projects. Evaluated three proposals: (1) Customer service chatbot - 40% support cost reduction potential, (2) Document classification system - 10x productivity improvement, (3) Predictive maintenance - 15% downtime reduction. Team voted to prioritize chatbot and document classifier for immediate development. James to develop detailed implementation plan with resource requirements by Oct 10."
+  },
+  {
+    "id": "note_003",
+    "meeting_title": "Budget Review - Engineering Department",
+    "date": "2025-10-05T10:00:00",
+    "attendees": ["Marcus Rodriguez", "Sarah Chen"],
+    "summary": "Marcus presented engineering budget concerns: 18% cloud cost overrun due to increased user load, delayed hires from Q3 pushing into Q4, and additional QA needs for product launch ($45K). Agreed on mitigation strategies: optimize cloud resources for $12K monthly savings, defer one hire to January (saves $85K), reallocate training budget to QA. Revised forecast brings engineering within 3% of target."
+  },
+  {
+    "id": "note_004",
+    "meeting_title": "Product Launch Prep - Marketing Sync",
+    "date": "2025-10-08T13:00:00",
+    "attendees": ["Emily Thompson", "Marketing Team", "Sarah Chen", "Creative Director"],
+    "summary": "Confirmed November 15 launch date and reviewed readiness across all workstreams. Marketing collateral 80% complete, pricing model awaiting finance approval, 3 distribution partnerships confirmed with 2 pending. Discussed go/no-go criteria for October 22 decision meeting. Key risk identified: potential component delays from supplier - Marcus monitoring closely. Beta testing feedback due Oct 12 will inform final feature adjustments."
+  },
+  {
+    "id": "note_005",
+    "meeting_title": "AI Ethics & Governance Meeting",
+    "date": "2025-10-10T15:00:00",
+    "attendees": ["Dr. James Lee", "Legal Team", "Sarah Chen", "Compliance Officer"],
+    "summary": "Reviewed comprehensive AI Ethics & Governance Framework covering data privacy protocols, bias detection strategies, human oversight requirements, and model transparency standards. Legal team raised questions about liability for AI-generated outputs - requires additional research on emerging regulations. Agreed to establish quarterly AI audit process with external review. Framework to be presented to steering committee on Oct 31 pending legal sign-off."
+  },
+  {
+    "id": "note_006",
+    "meeting_title": "Q4 Budget - Department Heads Meeting",
+    "date": "2025-10-12T09:00:00",
+    "attendees": ["All Department Heads", "CFO Robert Kim", "Sarah Chen"],
+    "summary": "Comprehensive two-hour budget review with all departments. Engineering presented $127K overage with mitigation plan, Marketing $43K over due to launch campaigns, Operations $68K under budget from automation efficiencies, HR $52K under from reduced turnover. Net organizational variance: $50K over budget (1.2%). CFO requested detailed justifications for variances and contingency plan for 10% revenue shortfall scenario. Identified $95K in additional savings opportunities across departments. Final board-ready budget to be prepared for Nov 2 presentation."
+  },
+  {
+    "id": "note_007",
+    "meeting_title": "Product Launch - Beta Testing Review",
+    "date": "2025-10-15T10:00:00",
+    "attendees": ["Emily Thompson", "QA Team", "Product Team", "Engineering"],
+    "summary": "Reviewed beta testing results: 87% user satisfaction, core functionality working well, but 3 critical bugs identified (iOS crash, payment timeout, data sync lag). Mobile UI needs refinement based on user feedback. Onboarding flow averaging 8 minutes vs target of 3 minutes. Team agreed: fix critical bugs before launch (2-week timeline acceptable), defer UI improvements to v1.1 post-launch. QA confident all issues can be resolved before October 22 go/no-go decision. Michael Park to provide daily bug fix updates."
+  },
+  {
+    "id": "note_008",
+    "meeting_title": "AI Pilot Projects - Progress Check",
+    "date": "2025-10-17T14:00:00",
+    "attendees": ["Dr. James Lee", "Data Science Team", "Sarah Chen", "Operations Lead"],
+    "summary": "Excellent progress reported across AI pilots. Customer service bot handling 35% of tier-1 tickets autonomously with 92% satisfaction - ready for production deployment. Document classifier at 89% accuracy, processing 500 docs/hour vs 50 manual - production ready mid-November. Predictive maintenance behind schedule by 1 week, awaiting additional sensor data from operations. Decision: fast-track chatbot to production this month, allocate additional resources to accelerate document classifier. James to present results to steering committee Oct 31."
+  },
+  {
+    "id": "note_009",
+    "meeting_title": "Budget Variance Analysis",
+    "date": "2025-10-19T11:00:00",
+    "attendees": ["Marcus Rodriguez", "Finance Team", "Sarah Chen"],
+    "summary": "Completed detailed Q3 variance analysis and Q4 projections. Engineering and Marketing over budget offset by Operations and HR savings. Q4 adjustments implemented: reduced training budget $30K, deferred non-critical hires to Q1, reallocated ops savings to marketing for launch support. Revised forecast shows organization closing within 2% of target budget. Cash flow projection through Q1 2026 remains positive. Finance team confident in presenting results to board with comprehensive explanations for all variances."
+  },
+  {
+    "id": "note_010",
+    "meeting_title": "Product Launch - Final Go/No-Go Decision",
+    "date": "2025-10-22T09:00:00",
+    "attendees": ["Emily Thompson", "Executive Team", "Sarah Chen", "Marcus Rodriguez"],
+    "summary": "DECISION: GO for November 15 launch. All critical bugs verified fixed, marketing materials approved, 5 distribution partnerships confirmed, support team training scheduled Nov 8-10, website ready for deployment, inventory and logistics confirmed, legal approvals obtained. Minor risks accepted: mobile UI refinements deferred to v1.1, backup supplier activated for component delay contingency. Financial projections: $285K launch budget on target, $450K projected first-month revenue, 7.6-month payback. Executive team unanimous in approval. Emily to coordinate final preparations with all teams."
+  },
+  {
+    "id": "note_011",
+    "meeting_title": "AI Training Session - Company-Wide Enablement",
+    "date": "2025-10-24T13:00:00",
+    "attendees": ["All Staff", "Dr. James Lee", "External AI Trainer", "Sarah Chen"],
+    "summary": "Successful company-wide AI training with 98% attendance. Covered AI tool capabilities, human-AI collaboration best practices, responsible usage guidelines, data privacy protocols, and ethical considerations. External trainer provided industry context and case studies. Q&A session addressed staff concerns about AI replacing jobs - James emphasized augmentation not replacement philosophy. Post-training survey: 92% felt more confident using AI tools, 85% excited about AI integration into workflows. Follow-up departmental workshops scheduled for November to address specific use cases."
+  },
+  {
+    "id": "note_012",
+    "meeting_title": "Q4 Budget - Final Adjustments with CFO",
+    "date": "2025-10-26T10:00:00",
+    "attendees": ["Marcus Rodriguez", "Sarah Chen", "CFO Robert Kim"],
+    "summary": "Final budget reconciliation meeting before Nov 2 board presentation. CFO reviewed all departmental budgets and variance explanations. Prepared talking points for $50K overage with strong justification tied to strategic investments (AI, product launch). Developed contingency plan for 10% revenue shortfall: defer 2 Q1 hires, reduce discretionary spending by $75K, maintain 3-month cash reserve. Updated cash flow projection through Q1 2026 shows healthy position. CFO confident in board approval, praised operational efficiency gains. Sarah and Marcus to deliver joint presentation to board."
+  },
+  {
+    "id": "note_013",
+    "meeting_title": "Product Launch - Marketing Campaign Review",
+    "date": "2025-10-29T14:00:00",
+    "attendees": ["Emily Thompson", "Creative Team", "Sarah Chen", "Brand Manager"],
+    "summary": "Final review and approval of all marketing materials: 2-minute product video, 20 social media assets, 5 email campaign templates, press release, website banners and landing pages. All materials align with brand guidelines and strategic messaging. Sarah particularly impressed with positioning statement clarity. Minor copy edits requested on email templates. Creative team to deliver final files by EOD Oct 30 to meet production deadlines. Discussed launch day social media strategy and influencer partnership activations. Team confident in campaign's ability to drive awareness and signups."
+  },
+  {
+    "id": "note_014",
+    "meeting_title": "AI Strategy - Steering Committee",
+    "date": "2025-10-31T09:00:00",
+    "attendees": ["Executive Team", "Dr. James Lee", "Sarah Chen", "CFO", "CTO"],
+    "summary": "James presented Phase 1 results and Phase 2 funding request. Phase 1 achievements: chatbot saving $180K annually launching this month, document classifier delivering 10x productivity launching November, predictive maintenance on track for Q1. Phase 2 proposal: $450K investment for sales forecasting AI (15% revenue uplift), automated code review (30% faster dev cycles), intelligent scheduling assistant (5 hours/week per manager). Expected combined ROI: $1.2M annually (2.7x return). Executive team impressed with Phase 1 execution. APPROVED Phase 2 with condition: quarterly progress reviews with clear success metrics. James to begin Phase 2 planning immediately."
+  },
+  {
+    "id": "note_015",
+    "meeting_title": "Q4 Budget - Board Presentation",
+    "date": "2025-11-02T14:00:00",
+    "attendees": ["Board of Directors", "Marcus Rodriguez", "Sarah Chen", "Executive Team"],
+    "summary": "Presented Q4 budget to board: $4.2M total (2% variance from plan), strategic investments in AI ($450K) and product launch ($285K), $120K operational savings identified, positive cash flow through Q2 2026. Board questions focused on AI ROI and product launch risk mitigation - team provided comprehensive responses with data backing. Board particularly impressed with operational efficiency gains and proactive cost management. APPROVED: Q4 budget as presented, AI Phase 2 funding ($450K), Q1 2026 hiring plan (6 positions). Board chair commended team's fiscal discipline and strategic vision. Strong endorsement for continued AI investment."
+  },
+  {
+    "id": "note_016",
+    "meeting_title": "Product Launch - T-7 Days Readiness Check",
+    "date": "2025-11-08T10:00:00",
+    "attendees": ["Launch Team", "Emily Thompson", "Sarah Chen", "All Workstream Leads"],
+    "summary": "Final countdown meeting - one week to launch. Comprehensive readiness verification across all workstreams: technical infrastructure load-tested and ready, customer support training completed (94% pass rate on certification), marketing campaigns scheduled and approved, inventory verified with backup supplier on standby, legal and compliance final sign-offs received, command center setup complete with monitoring dashboards operational. War room protocol reviewed: daily 9am standups, real-time metrics tracking, escalation procedures, incident response protocols. Team morale high, everyone confident and excited. Emily emphasized importance of clear communication and quick decision-making during launch week. Final team brief scheduled for Nov 14 (day before launch)."
+  },
+  {
+    "id": "note_017",
+    "meeting_title": "AI Model Performance Review",
+    "date": "2025-11-10T15:00:00",
+    "attendees": ["Dr. James Lee", "ML Engineers", "Product Team", "Operations"],
+    "summary": "Weekly model performance review with focus on optimization opportunities. Customer service bot at 92% accuracy (target 95%) - identified need for 500 additional labeled training examples to reduce 8% false positive rate. Document classifier at 89% overall accuracy but struggling with legal documents (76%) - requires domain-specific training data. Predictive maintenance model training progressing but only 60% of required sensor data collected from operations - escalated data collection priority. Team discussed trade-offs between model complexity and interpretability. Agreed on timeline: retrain chatbot by Nov 20, enhance document classifier with legal corpus by Dec 1. James emphasized accuracy improvements directly impact ROI and user trust."
+  },
+  {
+    "id": "note_018",
+    "meeting_title": "Product Launch Day - Command Center Operations",
+    "date": "2025-11-15T08:00:00",
+    "attendees": ["All Launch Team", "Emily Thompson", "Sarah Chen", "Executive Team"],
+    "summary": "LAUNCH DAY! Command center operational 8am-8pm with real-time monitoring. Hourly metrics review showed strong performance: 412 signups in first 4 hours (on track for 1,000 in 24 hours), 0.3% error rate (well below 2% target), 3.2 sec average page load (beating 5 sec target), social media trending #3 in category with 2,400 engagements. Only 2 minor incidents reported and resolved within 30 minutes. Customer feedback overwhelmingly positive. Executive briefings every 2 hours showed consistent momentum. By end of day: 1,247 signups, $32K revenue. Team executed flawlessly with excellent communication and coordination. Sarah praised team's professionalism and preparation."
+  },
+  {
+    "id": "note_019",
+    "meeting_title": "Post-Launch Debrief",
+    "date": "2025-11-18T13:00:00",
+    "attendees": ["Launch Team", "Emily Thompson", "Sarah Chen", "Department Leads"],
+    "summary": "Comprehensive post-launch retrospective. Final 72-hour metrics: 1,847 signups (185% of target), $47K revenue, 94% customer satisfaction, only 2 P2 incidents (both resolved <2 hours). Team discussed what went well: excellent command center coordination, marketing campaigns exceeded expectations, technical infrastructure flawless, support team well-prepared. Areas for improvement: mobile UI had minor issues (fixed in v1.0.1), initial inventory allocation too conservative, some communication gaps during incident response. Action items: document launch playbook, enhance mobile testing protocols, create incident response runbook. Team celebrated success and learnings. Emily thanked everyone for exceptional execution. Team dinner scheduled for Friday to celebrate."
+  },
+  {
+    "id": "note_020",
+    "meeting_title": "AI Strategy - Phase 2 Planning",
+    "date": "2025-11-20T10:00:00",
+    "attendees": ["Dr. James Lee", "Engineering Leads", "Sarah Chen", "Product Managers"],
+    "summary": "Kicked off AI Phase 2 planning with board-approved $450K budget. Established priority order: (1) Sales forecasting AI - highest business impact potential, (2) Code review automation - significant engineering efficiency gains, (3) Intelligent scheduling assistant - cross-functional productivity improvement. Resource allocation: 3 ML engineers (2 existing + 1 new hire), 1 dedicated AI product manager, $15K/month cloud budget. Timeline: Q4 2025 planning & architecture, Q1 2026 development & testing, Q2 2026 pilot programs, Q3 2026 production rollout. Success factors discussed: tight collaboration with business units, iterative development with user feedback, strong governance and monitoring. Team excited about Phase 2 based on Phase 1's success. James to develop detailed project plans by Dec 1."
+  }
+]

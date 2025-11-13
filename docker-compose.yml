@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+
+  # AI Executive Assistant App
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai_assistant_app
+    ports:
+      - "8501:8501"
+    environment:
+      # MinIO Configuration (already running separately)
+      MINIO_ENDPOINT: ${MINIO_ENDPOINT}
+      MINIO_ACCESS_KEY: ${MINIO_ACCESS_KEY}
+      MINIO_SECRET_KEY: ${MINIO_SECRET_KEY}
+      MINIO_SECURE: "${MINIO_SECURE}"
+      MINIO_BUCKET_CONVERSATIONS: ${MINIO_BUCKET_CONVERSATIONS}
+      MINIO_BUCKET_CACHE: ${MINIO_BUCKET_CACHE}
+      MINIO_BUCKET_DATA: ${MINIO_BUCKET_DATA}
+      MINIO_BUCKET_LOGS: ${MINIO_BUCKET_LOGS}
+      
+      # App Configuration
+      ENVIRONMENT: ${ENVIRONMENT}
+      LLM_MODEL: ${LLM_MODEL}
+      
+      # API Keys
+      GROQ_API_KEY: ${GROQ_API_KEY}
+      
+      # Logging
+      LOG_LEVEL: ${LOG_LEVEL}
+      
+    networks:
+      - ai_assistant_network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+networks:
+  ai_assistant_network:
+    driver: bridge

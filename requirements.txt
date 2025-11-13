@@ -1,0 +1,28 @@
+# Core LangGraph + LangChain
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# LLM + API
+httpx
+tenacity
+
+# Data Handling
+pandas
+numpy
+python-dateutil
+faker
+
+# Configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# Backend / API
+fastapi
+uvicorn[aiofiles]
+
+# Database (if needed)
+minio

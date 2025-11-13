@@ -1,0 +1,402 @@
+[
+  {
+    "id": "log_001",
+    "date": "2025-10-01T09:00:00",
+    "hours": 2.5,
+    "project": "Q4 Budget",
+    "user": "Sarah Chen",
+    "description": "Led Q4 Planning Kickoff meeting with all department heads. Reviewed strategic priorities, discussed budget optimization targets, and set expectations for October deliverables. Follow-up: Chase department heads for budget submissions by Oct 5."
+  },
+  {
+    "id": "log_002",
+    "date": "2025-10-01T14:00:00",
+    "hours": 3,
+    "project": "Q4 Budget",
+    "user": "Sarah Chen",
+    "description": "Reviewed previous quarter's financial performance and variance reports. Identified trends in spending patterns across departments. Prepared preliminary analysis for CFO discussion. Need to dig deeper into engineering cloud cost overruns."
+  },
+  {
+    "id": "log_003",
+    "date": "2025-10-03T14:00:00",
+    "hours": 2,
+    "project": "AI Strategy",
+    "user": "Sarah Chen",
+    "description": "Participated in AI Strategy Workshop with James and data science team. Evaluated three pilot proposals - chatbot, document classifier, and predictive maintenance. Impressed with ROI projections. Approved prioritization of chatbot and document classifier for immediate development."
+  },
+  {
+    "id": "log_004",
+    "date": "2025-10-03T10:00:00",
+    "hours": 4,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Facilitated AI Strategy Workshop - presented pilot proposals with business cases. Team brainstorming session generated excellent use case ideas. Received approval to proceed with chatbot and document classifier. Action: Develop detailed implementation plan with resource requirements by Oct 10."
+  },
+  {
+    "id": "log_005",
+    "date": "2025-10-05T10:00:00",
+    "hours": 1.5,
+    "project": "Q4 Budget",
+    "user": "Sarah Chen",
+    "description": "Budget review meeting with Marcus - discussed engineering cost overruns and mitigation strategies. Agreed on cloud optimization plan ($12K/month savings), deferred one hire to January, reallocated training budget to QA. Good solutions that keep us on track."
+  },
+  {
+    "id": "log_006",
+    "date": "2025-10-05T09:00:00",
+    "hours": 3,
+    "project": "Q4 Budget",
+    "user": "Marcus Rodriguez",
+    "description": "Prepared engineering budget review presentation for Sarah. Analyzed Q3 actuals, identified cost overruns (cloud +18%, delayed hires, QA needs), and developed mitigation plan. Cloud optimization could save $144K annually - significant impact."
+  },
+  {
+    "id": "log_007",
+    "date": "2025-10-08T13:00:00",
+    "hours": 1.5,
+    "project": "Product Launch",
+    "user": "Sarah Chen",
+    "description": "Marketing sync with Emily - November 15 launch confirmed. Reviewed readiness across all workstreams. Marketing 80% complete, beta testing underway, partnerships progressing. Key risk: potential component delays from supplier - asked Marcus to monitor closely."
+  },
+  {
+    "id": "log_008",
+    "date": "2025-10-08T11:00:00",
+    "hours": 4,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Led product launch marketing sync. Presented status updates across all workstreams, discussed go/no-go criteria, identified risks and mitigation strategies. Team is well-coordinated and on track. Finalized timeline for marketing deliverables through October 30."
+  },
+  {
+    "id": "log_009",
+    "date": "2025-10-10T15:00:00",
+    "hours": 1.5,
+    "project": "AI Strategy",
+    "user": "Sarah Chen",
+    "description": "AI Ethics & Governance meeting with James and legal team. Reviewed comprehensive framework covering privacy, bias, oversight, and compliance. Legal raised good questions about liability for AI outputs - needs more research. Strong foundation for responsible AI deployment."
+  },
+  {
+    "id": "log_010",
+    "date": "2025-10-10T13:00:00",
+    "hours": 4,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Presented AI Ethics & Governance Framework to legal team. Detailed discussion on data privacy protocols, bias detection, human oversight requirements. Legal concerned about liability for AI-generated outputs - will research emerging regulations. Need to establish quarterly audit process."
+  },
+  {
+    "id": "log_011",
+    "date": "2025-10-12T09:00:00",
+    "hours": 2,
+    "project": "Q4 Budget",
+    "user": "Sarah Chen",
+    "description": "Facilitated comprehensive Q4 budget review with all department heads and CFO. Engineering +$127K, Marketing +$43K offset by Ops -$68K and HR -$52K. Net $50K over (1.2%). CFO requested detailed variance justifications and contingency plan. Good progress identifying $95K additional savings."
+  },
+  {
+    "id": "log_012",
+    "date": "2025-10-12T13:00:00",
+    "hours": 2,
+    "project": "Q4 Budget",
+    "user": "Sarah Chen",
+    "description": "Post-budget meeting debrief and action planning. Assigned follow-up items to department heads: detailed variance explanations, contingency planning for revenue shortfall scenarios. Set timeline for board presentation prep - Nov 2 deadline is tight but achievable."
+  },
+  {
+    "id": "log_013",
+    "date": "2025-10-12T09:00:00",
+    "hours": 3,
+    "project": "Q4 Budget",
+    "user": "Marcus Rodriguez",
+    "description": "Presented engineering budget at department heads meeting. Explained cloud cost overruns, hiring delays, and QA resource needs. Presented mitigation strategies - well received by CFO. Need to prepare more detailed justifications for board presentation."
+  },
+  {
+    "id": "log_014",
+    "date": "2025-10-15T10:00:00",
+    "hours": 1.5,
+    "project": "Product Launch",
+    "user": "Sarah Chen",
+    "description": "Beta testing review meeting - 87% satisfaction but 3 critical bugs identified. Team agreed to fix bugs before launch (2 weeks acceptable), defer UI improvements to v1.1. Confident issues will be resolved before Oct 22 go/no-go decision. QA team doing excellent work."
+  },
+  {
+    "id": "log_015",
+    "date": "2025-10-15T10:00:00",
+    "hours": 2.5,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Led beta testing review with QA and product teams. Analyzed user feedback and bug reports. Prioritized critical bugs for immediate fix, documented UI improvements for v1.1. Coordinated with engineering on fix timeline. Keeping launch date on track."
+  },
+  {
+    "id": "log_016",
+    "date": "2025-10-17T14:00:00",
+    "hours": 1.5,
+    "project": "AI Strategy",
+    "user": "Sarah Chen",
+    "description": "AI pilot progress check - excellent results! Chatbot handling 35% of tickets at 92% satisfaction, ready for production. Document classifier at 89% accuracy, production-ready mid-Nov. Predictive maintenance slightly behind due to data collection delays. Approved fast-tracking chatbot to production."
+  },
+  {
+    "id": "log_017",
+    "date": "2025-10-17T13:00:00",
+    "hours": 3,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Presented AI pilot progress to Sarah and team. Customer service bot exceeding expectations - $180K annual savings potential. Document classifier performing well, needs more edge case training data. Predictive maintenance behind schedule - operations team struggling with sensor data collection, need to escalate."
+  },
+  {
+    "id": "log_018",
+    "date": "2025-10-19T11:00:00",
+    "hours": 1,
+    "project": "Q4 Budget",
+    "user": "Sarah Chen",
+    "description": "Budget variance analysis meeting with Marcus and finance team. Reviewed Q3 actuals and Q4 projections. Impressed with Q4 adjustments bringing us to within 2% of target. Cash flow looks healthy through Q1 2026. Ready for CFO final review and board presentation prep."
+  },
+  {
+    "id": "log_019",
+    "date": "2025-10-19T09:00:00",
+    "hours": 4,
+    "project": "Q4 Budget",
+    "user": "Marcus Rodriguez",
+    "description": "Completed comprehensive Q3 variance analysis and Q4 forecast adjustments. Analyzed spending patterns, calculated impact of mitigation strategies, updated cash flow projections. Revised forecast shows strong position. Prepared presentation materials for Sarah and CFO review."
+  },
+  {
+    "id": "log_020",
+    "date": "2025-10-22T09:00:00",
+    "hours": 1.5,
+    "project": "Product Launch",
+    "user": "Sarah Chen",
+    "description": "Go/No-Go decision meeting with executive team. DECISION: GO for Nov 15 launch. All critical bugs fixed, marketing ready, partnerships confirmed, support trained. Minor risks acceptable with mitigation plans in place. Emily's preparation was exceptional - confident in successful launch."
+  },
+  {
+    "id": "log_021",
+    "date": "2025-10-22T08:00:00",
+    "hours": 3,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Prepared and delivered go/no-go presentation to executive team. Compiled readiness status across all workstreams, assessed risks, presented financial projections. Received unanimous GO approval for Nov 15 launch. Now coordinating final preparations with all teams. Launch week protocol to be distributed."
+  },
+  {
+    "id": "log_022",
+    "date": "2025-10-24T13:00:00",
+    "hours": 3,
+    "project": "AI Strategy",
+    "user": "Sarah Chen",
+    "description": "Attended company-wide AI training session. Great turnout (98% attendance) and positive energy. James and external trainer did excellent job covering AI capabilities, best practices, and ethical guidelines. Post-survey showed 92% feel more confident using AI tools. Good foundation for AI adoption."
+  },
+  {
+    "id": "log_023",
+    "date": "2025-10-24T12:00:00",
+    "hours": 4,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Delivered company-wide AI training with external trainer. Covered tool capabilities, collaboration best practices, responsible usage, and ethics. Q&A session addressed job replacement concerns - emphasized augmentation philosophy. Excellent engagement from staff, positive feedback. Follow-up departmental workshops scheduled."
+  },
+  {
+    "id": "log_024",
+    "date": "2025-10-26T10:00:00",
+    "hours": 2,
+    "project": "Q4 Budget",
+    "user": "Sarah Chen",
+    "description": "Final budget reconciliation with Marcus and CFO. Reviewed all variance explanations, developed talking points for $50K overage, created contingency plan for revenue shortfall scenarios. CFO confident in board approval. Joint presentation to board prepared and rehearsed. Ready for Nov 2 meeting."
+  },
+  {
+    "id": "log_025",
+    "date": "2025-10-26T09:00:00",
+    "hours": 4,
+    "project": "Q4 Budget",
+    "user": "Marcus Rodriguez",
+    "description": "Final budget prep session with Sarah and CFO. Walked through all departmental budgets, variance justifications, and contingency plans. Updated cash flow projections incorporating latest assumptions. Finalized board presentation deck. CFO praised operational efficiency gains - strong endorsement."
+  },
+  {
+    "id": "log_026",
+    "date": "2025-10-29T14:00:00",
+    "hours": 1.5,
+    "project": "Product Launch",
+    "user": "Sarah Chen",
+    "description": "Final marketing materials review with Emily and creative team. Product video is excellent, social assets on-brand, positioning statement clear and compelling. Approved all materials with minor copy edits. Creative team delivered outstanding work. Marketing campaign will drive strong awareness."
+  },
+  {
+    "id": "log_027",
+    "date": "2025-10-29T13:00:00",
+    "hours": 3,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Led final marketing materials review with Sarah and creative team. Presented all assets: video, social graphics, email templates, press release, website materials. Received approval with minor edits. Team delivered exceptional creative work on tight timeline. Final files to production by EOD Oct 30."
+  },
+  {
+    "id": "log_028",
+    "date": "2025-10-31T09:00:00",
+    "hours": 2,
+    "project": "AI Strategy",
+    "user": "Sarah Chen",
+    "description": "AI Steering Committee meeting - James presented Phase 1 results and Phase 2 funding request. Phase 1 achievements impressive: chatbot $180K savings, document classifier 10x productivity. Exec team approved Phase 2 ($450K) for sales forecasting, code review automation, and scheduling assistant. Expected $1.2M ROI. Great success."
+  },
+  {
+    "id": "log_029",
+    "date": "2025-10-31T08:00:00",
+    "hours": 4,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Presented to AI Steering Committee - Phase 1 results and Phase 2 proposal. Demonstrated chatbot savings, document classifier productivity gains, predictive maintenance progress. Requested $450K for Phase 2 initiatives with $1.2M ROI projection. Received executive approval with quarterly progress review condition. Excellent outcome."
+  },
+  {
+    "id": "log_030",
+    "date": "2025-11-02T14:00:00",
+    "hours": 2,
+    "project": "Q4 Budget",
+    "user": "Sarah Chen",
+    "description": "Q4 budget board presentation with Marcus. Presented $4.2M budget, strategic investments, operational savings, and positive cash flow projections. Board questions focused on AI ROI and launch risk mitigation - provided comprehensive data-backed responses. APPROVED: Q4 budget, AI Phase 2 funding, Q1 hiring plan. Excellent result."
+  },
+  {
+    "id": "log_031",
+    "date": "2025-11-02T13:00:00",
+    "hours": 4,
+    "project": "Q4 Budget",
+    "user": "Marcus Rodriguez",
+    "description": "Co-presented Q4 budget to board with Sarah. Detailed financial analysis, variance justifications, strategic investment rationale. Board asked tough questions but our preparation paid off. Received approval for all requests including AI Phase 2 funding. Board chair praised fiscal discipline and strategic vision."
+  },
+  {
+    "id": "log_032",
+    "date": "2025-11-08T10:00:00",
+    "hours": 1.5,
+    "project": "Product Launch",
+    "user": "Sarah Chen",
+    "description": "T-7 days readiness check - comprehensive verification across all workstreams. Infrastructure ready, support trained (94% cert pass rate), marketing scheduled, inventory confirmed, compliance approved, command center operational. Team morale excellent, everyone excited and confident. One week to go!"
+  },
+  {
+    "id": "log_033",
+    "date": "2025-11-08T09:00:00",
+    "hours": 3,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Led T-7 days readiness meeting with all launch workstream leads. Verified every checklist item - 100% green status. Reviewed war room protocol, escalation procedures, incident response. Team prepared and energized. Final team brief scheduled for Nov 14. Ready for successful launch."
+  },
+  {
+    "id": "log_034",
+    "date": "2025-11-10T15:00:00",
+    "hours": 1.5,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Weekly AI model performance review. Chatbot at 92% accuracy (need 95% target) - requires 500 more training examples to reduce false positives. Document classifier 89% overall but struggling with legal docs (76%) - need domain-specific training. Prioritized optimization work for next 2 weeks."
+  },
+  {
+    "id": "log_035",
+    "date": "2025-11-15T08:00:00",
+    "hours": 10,
+    "project": "Product Launch",
+    "user": "Sarah Chen",
+    "description": "LAUNCH DAY! Command center operational 8am-8pm. Monitored real-time metrics throughout day: 1,247 signups (123% of target), $32K revenue, 0.3% error rate, excellent customer feedback. Team executed flawlessly - communication, coordination, incident response all excellent. By evening, clear launch is major success. Proud of team."
+  },
+  {
+    "id": "log_036",
+    "date": "2025-11-15T07:00:00",
+    "hours": 12,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "LAUNCH DAY! In command center 7am-7pm coordinating across all teams. Hourly metrics reviews showed consistent strong performance. Only 2 minor incidents, both resolved quickly. Customer feedback overwhelmingly positive. Social media trending. By EOD: 1,247 signups, 185% of daily target. Team celebration well-deserved. Exhausted but thrilled!"
+  },
+  {
+    "id": "log_037",
+    "date": "2025-11-18T13:00:00",
+    "hours": 1.5,
+    "project": "Product Launch",
+    "user": "Sarah Chen",
+    "description": "Post-launch debrief and retrospective. Final 72-hour metrics: 1,847 signups (185% of target), $47K revenue, 94% satisfaction. Team discussed successes and improvement areas. Emily's leadership was exceptional throughout. Documented lessons learned for future launches. Team dinner Friday to celebrate remarkable achievement."
+  },
+  {
+    "id": "log_038",
+    "date": "2025-11-18T12:00:00",
+    "hours": 3,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Led post-launch retrospective with full team. Analyzed metrics, collected feedback, identified what worked well and areas for improvement. Documented lessons learned: excellent coordination praised, identified process improvements for mobile testing and incident response. Assigned action items for launch playbook documentation."
+  },
+  {
+    "id": "log_039",
+    "date": "2025-11-20T10:00:00",
+    "hours": 2,
+    "project": "AI Strategy",
+    "user": "Sarah Chen",
+    "description": "AI Phase 2 planning kickoff with James and engineering leads. Established priority order: sales forecasting, code review automation, scheduling assistant. Reviewed resource allocation (3 ML engineers, 1 PM, $15K/month cloud). Timeline: Q4 planning, Q1 dev, Q2 pilots, Q3 production. Excited about Phase 2 based on Phase 1 success."
+  },
+  {
+    "id": "log_040",
+    "date": "2025-11-20T09:00:00",
+    "hours": 4,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Led AI Phase 2 planning session with engineering leads and product managers. Prioritized initiatives based on business impact and feasibility. Defined resource needs and timeline. Team energized by Phase 1 results and ready to accelerate AI adoption. Action: Develop detailed project plans by Dec 1."
+  },
+  {
+    "id": "log_041",
+    "date": "2025-10-28T14:00:00",
+    "hours": 3,
+    "project": "Q4 Budget",
+    "user": "Marcus Rodriguez",
+    "description": "Implemented cloud infrastructure optimizations identified in budget review. Rightsized instances, implemented auto-scaling, optimized storage. Initial results show 22% cost reduction in test environment. Projected $14K/month savings (exceeding $12K target). Full rollout scheduled for next week."
+  },
+  {
+    "id": "log_042",
+    "date": "2025-10-16T09:00:00",
+    "hours": 4,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Coordinated with distribution partners to finalize launch agreements. Confirmed 5 partnerships, negotiated terms, aligned on launch day coordination. Partners excited about product and committed to promoting launch. Distribution network will provide strong market reach from day one."
+  },
+  {
+    "id": "log_043",
+    "date": "2025-11-12T10:00:00",
+    "hours": 3,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Worked with ML team on chatbot accuracy improvements. Collected and labeled 300 additional training examples (60% of 500 target). Analyzed false positive patterns to inform data collection strategy. On track to complete retraining by Nov 20 deadline."
+  },
+  {
+    "id": "log_044",
+    "date": "2025-11-19T14:00:00",
+    "hours": 2,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Started documenting launch playbook based on lessons learned. Outlined sections: pre-launch planning, readiness verification, command center operations, incident response, post-launch analysis. Collecting input from all workstream leads. Target completion: Dec 1."
+  },
+  {
+    "id": "log_045",
+    "date": "2025-10-30T09:00:00",
+    "hours": 2,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Finalized AI Ethics & Governance Framework incorporating legal feedback. Updated sections on liability, added compliance checkpoints, enhanced transparency requirements. Prepared final version for steering committee presentation Oct 31. Strong foundation for responsible AI deployment."
+  },
+  {
+    "id": "log_046",
+    "date": "2025-11-05T13:00:00",
+    "hours": 2,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Conducted final review of customer support training materials and certification exam. Adjusted difficulty based on pilot feedback. Ensured coverage of all critical troubleshooting scenarios. Training sessions Nov 8-10 will prepare support team for launch volume."
+  },
+  {
+    "id": "log_047",
+    "date": "2025-11-14T16:00:00",
+    "hours": 1,
+    "project": "Product Launch",
+    "user": "Sarah Chen",
+    "description": "Final pre-launch team brief. Reviewed launch day protocol, reminded everyone of escalation procedures, addressed last-minute questions. Team ready and excited. Emphasized importance of clear communication and quick decision-making. Tomorrow is the big day!"
+  },
+  {
+    "id": "log_048",
+    "date": "2025-11-16T09:00:00",
+    "hours": 2,
+    "project": "Product Launch",
+    "user": "Emily Thompson",
+    "description": "Post-launch monitoring and customer feedback analysis. Reviewed first 24 hours of customer comments, support tickets, social media mentions. Identified minor mobile UI issues (already fixed in v1.0.1). Overall sentiment very positive. Compiled feedback summary for team debrief."
+  },
+  {
+    "id": "log_049",
+    "date": "2025-11-21T10:00:00",
+    "hours": 3,
+    "project": "AI Strategy",
+    "user": "Dr. James Lee",
+    "description": "Began detailed Phase 2 project planning. Drafted technical architecture for sales forecasting AI, identified data requirements, estimated development timeline. Met with sales team to understand forecasting challenges and success criteria. Strong business case emerging."
+  },
+  {
+    "id": "log_050",
+    "date": "2025-11-13T14:00:00",
+    "hours": 2,
+    "project": "Q4 Budget",
+    "user": "Marcus Rodriguez",
+    "description": "Prepared Q4 forecast update reflecting actual launch costs and revised cloud savings estimates. Tracking well against board-approved budget. Started preliminary planning for Q1 2026 hiring requisitions - 6 positions approved by board."
+  }
+]
