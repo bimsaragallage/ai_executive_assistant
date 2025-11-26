@@ -3,7 +3,7 @@
 ## User Interface
 ![alt text](assets/Assistant_agent.png)
 
-## miniIO buckets
+## minIO buckets
 ![alt text](assets/miniIO_buckets.png)
 
 ## Overview
